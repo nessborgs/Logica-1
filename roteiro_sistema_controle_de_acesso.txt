@@ -1,0 +1,51 @@
+Roteiro de atividade prática
+Sistema de controle de acesso
+
+Observação: este arquivo foi gerado automaticamente para servir como roteiro de entrega.
+
+Roteiro de atividade prática
+Sistema de controle de acesso
+Disciplina: Lógica de Programação / Estruturas de decisão composta
+Código da aula: [SIS]ANO1C1B3S17A1
+
+1) Materiais utilizados
+- Computador / notebook
+- Editor de texto (VS Code, Notepad++, PyCharm ou similar)
+- Caderno para anotações
+- Python 3 instalado
+- Arquivo entregue: access_control.py
+
+2) Objetivo da atividade
+Desenvolver um pequeno sistema de controle de acesso em Python que demonstre o uso de estruturas de decisão composta (if, elif, else) e aninhamento. O sistema deve permitir autenticação de usuários, cadastro e exclusão (exigindo credencial de administrador).
+
+3) Passo a passo (execução)
+a) Abra um terminal no diretório contendo 'access_control.py'.
+b) Execute: python access_control.py
+c) Use a opção 1 para autenticar (usuários-padrão: aluno / senha123 ; professor / admin2025).
+d) Use a opção 2 para cadastrar um novo usuário.
+e) Use a opção 3 para remover um usuário (é preciso informar a senha do administrador 'professor').
+f) Use a opção 4 para listar os nomes de usuários cadastrados.
+g) Ao finalizar, envie este roteiro e o(s) arquivo(s) solicitados para o AVA.
+
+4) Demonstração das estruturas de decisão utilizadas
+- Verificação de existência do usuário: if username not in users -> acesso negado.
+- Comparação de senha: if password == users[username] -> acesso permitido; else -> contagem de tentativas.
+- Menu principal usando if / elif / else para decidir branch de execução.
+- Proteção para não remover o administrador (if username == "professor": ...).
+
+5) Resultado esperado
+- Autenticação bem-sucedida quando usuário e senha corretos.
+- Bloqueio temporário após 3 tentativas incorretas.
+- Cadastro registra novo usuário no arquivo users.json.
+- Remoção de usuários só com autorização de administrador.
+
+6) Observações e sugestões de melhoria
+- Para produção: não salvar senhas em texto simples — usar hashing (bcrypt/scrypt).
+- Implementar bloqueio por tempo (timestamp) ao atingir tentativas máximas.
+- Implementar níveis de permissão (roles) e registro de logs de acesso.
+
+7) Entrega
+- Baixe o arquivo 'access_control.py' e este roteiro (roteiro_sistema_controle_de_acesso.txt) e submeta no AVA conforme orientações da disciplina.
+
+Referência:
+- Material de apoio recebido (Logica.pdf). 
